@@ -4,6 +4,7 @@
 #include <algorithm>
 #include <map>
 #include <string>
+#include <sstream>
 
 #include "../debug.h"
 
